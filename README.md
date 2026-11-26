@@ -1,2 +1,6 @@
 # PEI-2
-Análisis de trayectoria balística
+
+Nuestro trabajo consiste en el análisis de trayectoria balística
+
+Los representantes del proyecto somos:
+Marín Rodríguez Neagu, Haytam Rossi El Aouaji, Alejandro Rodríguez Moreno, Daniel Robles
