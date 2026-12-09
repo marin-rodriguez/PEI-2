@@ -1,6 +1,7 @@
-# PEI-2
+# Grupo 2. Análisis de trayectoria balística con resistencia aerodinámica
 
-Nuestro trabajo consiste en el análisis de trayectoria balística
-
-Los representantes del proyecto somos:
-Marín Rodríguez Neagu, Haytam Rossi El Aouaji, Alejandro Rodríguez Moreno, Daniel Robles
+Integrantes del grupo:
+- Marín Rodríguez Neagu
+- Haytam Rossi El Aouaji
+- Alejandro Rodríguez Moreno
+- Daniel Robles Regis
